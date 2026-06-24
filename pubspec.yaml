@@ -1,0 +1,45 @@
+name: egg_timer
+description: A timer app for boiling eggs to the perfect texture.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flutter_local_notifications: ^17.2.4
+  permission_handler: ^11.3.1
+  timezone: ^0.9.4
+  audioplayers: ^6.0.0
+  google_fonts: ^6.2.1
+
+dev_dependencies:
+  flutter_launcher_icons: ^0.14.3
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^4.0.0
+  flutter_native_splash: ^2.4.1
+
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/logo/
+    - assets/burner/
+    - assets/pot/
+    - assets/sounds/
+
+flutter_native_splash:
+  color: "#FFF8D6"
+  android: true
+  ios: true
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/logo/app_icon.png"
