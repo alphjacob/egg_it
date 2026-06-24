@@ -1,16 +1,27 @@
-# egg_timer
+# 🥚 Egg-it
 
-A new Flutter project.
+Perfect eggs, every time.
 
-## Getting Started
+A Flutter application that helps users cook soft, jammy, hard, or custom eggs with animated cooking stages, notifications, and sound alerts.
 
-This project is a starting point for a Flutter application.
+## Features
 
-A few resources to get you started if this is your first Flutter project:
+- Soft Egg Timer
+- Jammy Egg Timer
+- Hard Egg Timer
+- Custom Timer
+- Animated Pot Stages
+- Cooking Burner Animation
+- Notification Alerts
+- Sound Alert on Completion
+- Splash Screen
+- Custom App Icon
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Built With
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Flutter
+- Dart
+
+## Developer
+
+Alphy Mary Jacob
